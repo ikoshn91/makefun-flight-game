@@ -1,0 +1,7 @@
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#1b1035;min-height:100vh}
+body{display:flex;align-items:center;justify-content:center;font-family:Verdana,Geneva,sans-serif}
+#stage{position:relative;width:min(1280px,100vw)}
+#sky{display:block;width:100%;height:auto;background:#2a1650;box-shadow:0 24px 80px rgba(0,0,0,.65)}
+#hint{position:absolute;left:0;right:0;bottom:-26px;text-align:center;color:#cdbcf5;font-size:13px;letter-spacing:.04em}
+@media (max-height:860px){#hint{display:none}}
